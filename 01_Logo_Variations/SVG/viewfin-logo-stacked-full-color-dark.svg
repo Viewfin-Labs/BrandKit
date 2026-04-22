@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 130" width="600" height="520">
+  <path d="M 75.0,20.0 L 105.3,37.5 L 105.3,72.5 L 75.0,90.0 L 44.7,72.5 L 44.7,37.5 Z" fill="#D4A853" opacity="0.15"/>
+  <path d="M 75.0,20.0 L 105.3,37.5 L 105.3,72.5 L 75.0,90.0 L 44.7,72.5 L 44.7,37.5 Z" fill="none" stroke="#D4A853" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 60,60 L 73,73 L 92,35" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="75" cy="33" r="3" fill="#D4A853"/>
+  <text x="75" y="118" text-anchor="middle" font-family="'DM Sans', Helvetica, Arial, sans-serif" font-size="28" font-weight="600" letter-spacing="0.5">
+    <tspan fill="#FFFFFF">View</tspan><tspan fill="#D4A853">Fin</tspan>
+  </text>
+</svg>
